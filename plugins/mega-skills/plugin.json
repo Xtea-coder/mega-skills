@@ -1,7 +1,7 @@
 {
   "name": "mega-skills",
   "description": "Ревью PR с вердиктом, ревью безопасности, ответы клиентам, preflight окружения, мульти-репо фичи",
-  "version": "1.4.0",
+  "version": "1.5.0",
   "author": {
     "name": "Famper"
   }
