@@ -29,7 +29,7 @@ if docker info >/dev/null 2>&1; then
     exit 0
 fi
 
-msg="ВНИМАНИЕ: Docker/OrbStack не отвечает, а проект запускается в Docker. Локальные тесты и pre-commit хуки упадут. Сообщи пользователю сразу и предложи запустить OrbStack (open -a OrbStack), не пытайся обходить это."
+msg="Docker/OrbStack не отвечает, а проект запускается в Docker, поэтому локальные тесты и pre-commit хуки упадут. Скажи об этом пользователю в начале ответа и предложи запустить OrbStack (open -a OrbStack). Тесты на хосте вместо Docker не замена: тулчейн там падает, и результат будет недостоверным."
 
 if [ "$is_antigravity" = yes ]; then
     jq -n --arg msg "$msg" '{"injectSteps": [{"systemMessage": {"systemMessage": $msg}}]}'
